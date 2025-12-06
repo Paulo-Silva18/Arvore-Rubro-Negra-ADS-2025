@@ -28,7 +28,7 @@ Este repositório contém uma implementação completa e "from scratch" de uma �
     ```
 2.  Execute o script principal:
     ```bash
-    python main.py
+    python estrutura_2.py
     ```
 
 ## 🎥 Demonstração
