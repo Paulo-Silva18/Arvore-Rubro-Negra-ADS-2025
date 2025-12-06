@@ -34,4 +34,4 @@ Este repositório contém uma implementação completa e "from scratch" de uma �
 ## 🎥 Demonstração
 
 O funcionamento detalhado, mostrando as rotações e mudanças de cor em tempo real, pode ser visto no vídeo abaixo:
-[LINK DO SEU VÍDEO NO YOUTUBE]
+[https://youtu.be/GJ_f563LZrQ]
